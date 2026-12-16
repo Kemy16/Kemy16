@@ -1,4 +1,4 @@
-# Hi, I'm Rodrigue Kemeyem Voukeng 👋
+# Hi, I'm Rodrig Kem 👋
 
 **Computer Science graduate transitioning into Data Analysis** — with a
 background in Java development and technical support, now building toward
